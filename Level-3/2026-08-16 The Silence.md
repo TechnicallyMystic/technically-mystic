@@ -1,6 +1,6 @@
-# [God Is In The Silence](https://technicallymystic.com/p/god-is-in-the-silence)
+# [The Silence](https://technicallymystic.com/p/god-is-in-the-silence)
 
-Subtitle: [Level 3: Union] ...
+Subtitle: [Level 3: Union]
 
 Posted: August 16, 2026
 
