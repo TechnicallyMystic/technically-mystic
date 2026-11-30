@@ -1,0 +1,41 @@
+name: Compile manuscript
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  compile:
+    # Avoid rerunning if the artifact commit itself triggers a push event.
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: true
+
+      - name: Install Pandoc and LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pandoc texlive-latex-extra texlive-fonts-recommended
+
+      - name: Compile manuscript
+        run: bash hack/compile_manuscript.sh
+
+      - name: Commit generated manuscript and PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- manuscript.md 'TechnicallyMystic-v*.pdf'
+          if git diff --cached --quiet; then
+            echo "Generated artifacts are already up to date."
+            exit 0
+          fi
+          git commit -m "Build manuscript artifacts"
+          git push
