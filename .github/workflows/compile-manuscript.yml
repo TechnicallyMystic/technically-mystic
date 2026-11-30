@@ -1,6 +1,7 @@
 name: Compile manuscript
 
 on:
+  workflow_dispatch: 
   push:
     branches:
       - main
