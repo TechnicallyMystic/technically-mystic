@@ -1,34 +1,46 @@
 #!/bin/bash
 set -euo pipefail
 
-# Compiles Technically Mystic into a PDF
-
-# Function to append file content + pagebreak
-process_files() {
+# Concatenate source files for the editable manuscript.
+ process_files() {
+     for file in "$@"; do
+         cat "$file"
+        printf "\n\n"
+     done
+ }
+ 
+# Add PDF-only page breaks between source files.
+process_pdf_files() {
     for file in "$@"; do
-        cat "$file"
-        # Add newlines before/after to ensure markdown parses the latex command correctly
-        printf "\n\n\\\newpage\n\n"
+		cat "$file"
+		printf "\n\n\\\newpage\n\n"
     done
 }
 
-# Create/Overwrite manuscript.md
-# We pass the globs as arguments to the function
-process_files \
-	      FRONTMATTER.md \
-	      Home/*.md \
-              Level-0/*.md \
-              Level-1/*.md \
-              Level-2/*.md \
-              Level-3/*.md \
-              Level-Null/*.md \
-              Field-Notes/*.md > manuscript.md
+files=(
+	FRONTMATTER.md
+	Home/*.md
+	Level-0/*.md
+	Level-1/*.md
+	Level-2/*.md
+	Level-3/*.md
+	Level-Null/*.md
+	Field-Notes/*.md
+)
 
-# Clean up old PDF
+# Create/overwrite manuscript.md without PDF-only LaTeX commands.
+process_files "${files[@]}" |
+    sed '/^[[:space:]]*\\\(frontmatter\|mainmatter\|newpage\|tableofcontents\)[[:space:]]*$/d' \
+    > manuscript.md
+
+# Keep PDF-specific markup out of manuscript.md.
+pdf_manuscript=$(mktemp)
+trap 'rm -f "$pdf_manuscript"' EXIT
+process_pdf_files "${files[@]}" > "$pdf_manuscript"
+
 rm -f TechnicallyMystic-v*.pdf
 
-# Run through Pandoc
-pandoc <(sed -e "s/VERSION_TAG/$(date +'%Y-%m-%d.0')/" -e "s/DATE/$(date +'%B %Y')/" metadata.yaml) manuscript.md \
+pandoc <(sed -e "s/VERSION_TAG/$(date +'%Y-%m-%d.0')/" -e "s/DATE/$(date +'%B %Y')/" metadata.yaml) "$pdf_manuscript" \
        -f markdown \
        -H hack/header.tex \
        -V geometry:margin=1.5in \
