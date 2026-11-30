@@ -1,10 +1,8 @@
-\frontmatter
 
 > "To the superficial observer, it will appear like madness"
 
 -- C.G. Jung, The Red Book
 
-\newpage
 
 # Dedication
 
@@ -36,7 +34,6 @@ These are mine.
 
 For whoever comes next.
 
-\newpage
 
 # Disclaimer
 
@@ -49,9 +46,7 @@ please consult a qualified healthcare professional.
 The author is not a licensed therapist, medical doctor, or ordained
 spiritual teacher. This is a field report, not a prescription.
 
-\newpage
 
-\tableofcontents
 
 # How to Read
 
@@ -77,12 +72,8 @@ The notes are grouped by depth:
 
 Read what resonates. Skip what doesn't. Return when you're ready.
 
-\newpage
-
-\mainmatter
 
 
-\newpage
 
 # [Who Am I](https://technicallymystic.com/p/who-am-i)
 
@@ -111,14 +102,10 @@ The backdrop of everything.
 
 *(The words... gone...)*
 
-\newpage
-
 # [Level 0 - Technical](https://technicallymystic.com/s/level-0-technical)
 
 Burnout, skepticism, and the rational analysis of spiritual phenomena. This is where I try to make sense of the “woo” without losing my grounding.
 
-
-\newpage
 
 # [The Engine(er) Is Smoking: A Survival Guide for Tech Burnout](https://technicallymystic.com/p/the-engineer-is-smoking-a-survival)
 
@@ -286,8 +273,6 @@ I intend to do a more “spiritual” take on this on a future date because that
 ### Update (Dec 20, 2025)
 The "spiritual take" is now live. If you are ready to move from survival (Level 0) to transformation, read the sequel: **[God is a Cosmic Masochist—A Meditation on Numbing](https://technicallymystic.com/p/god-is-a-cosmic-masochista-meditation)**.
 
-\newpage
-
 # [How to Love Without Strangling](https://technicallymystic.com/p/how-to-love-without-strangling)
 
 Subtitle: [Level 0: Technical] For when passion meets striving and becomes the obsession that strangles what you love.
@@ -332,8 +317,6 @@ Can we appreciate how this post even came?
 
 Apparently even the lessons about not strangling arrive by... not forcing them. Who knew.
 
-
-\newpage
 
 # [Part 1: When Meditation Stops Being Stress Relief](https://technicallymystic.com/p/part-1-when-meditation-stops-being)
 
@@ -469,8 +452,6 @@ I tried to keep up, but it was no use. I only saw one word several times that I 
 God.
 
 I didn't know what it meant. I didn't know what was happening. But I knew, somehow, that this wasn't just a strange dream.
-
-\newpage
 
 # [Pissing Into a Serene Lake: A Meditation on Modern Yoga Culture](https://technicallymystic.com/p/pissing-into-a-serene-lake-a-meditation)
 
@@ -643,8 +624,6 @@ So turn off the playlist. Sit in silence… and see what happens.
 [1](https://technicallymystic.com/p/pissing-into-a-serene-lake-a-meditation#footnote-anchor-1-180076590)  Fair warning**:** If you do this practice consistently for a few months, you might accidentally catapult yourself into what mystics call “The Dark Night of the Soul.” I’m not kidding. See my Level 1 and Level 2 sections on here for what that actually looks like.
 
 
-\newpage
-
 # [On Being Half Right](https://technicallymystic.com/p/on-being-half-right)
 
 Subtitle: [Level 0: Technical] What a divided brain reveals about spiritual experience
@@ -749,14 +728,10 @@ Make of that what you will. But I highly recommend this game.
 ## Footnotes
 [1] Taylor locates “I am” in the left hemisphere as the ego asserting separation. What I experienced as “I Am” is its opposite—a sense of Being before identity arises, before a name or label is attached to beingness.
 
-\newpage
-
 # [Level 1 - Transitional](https://technicallymystic.com/s/level-1-transitional)
 
 The messy middle where practice deepens and strange experiences begin to arise. For seekers who've noticed meditation no longer feels like simple stress relief.
 
-
-\newpage
 
 # [Insidious expectations](https://technicallymystic.com/p/insidious-expectations)
 
@@ -789,8 +764,6 @@ Turns out there’s a whole thing called the “Dark Night of the Senses” wher
 
 I’ll probably write a whole post about this book (I bookmarked the hell out of it because it described my experience so eerily), but for now: if your practice feels flat, maybe that’s actually progress. At least that’s what I’m telling myself.
 
-\newpage
-
 # [Something No One Told Me About Meditating: Falling In Love](https://technicallymystic.com/p/something-no-one-told-me-about-meditating)
 
 Subtitle: [Level 1: Transitional] How I accidentally stumbled into bhakti through consistent meditation
@@ -822,8 +795,6 @@ As crazy as this is, I thought I’d share in case someone else is going through
 > The mind did not choose this path, the heart did. The mind wanted definitive action, a set of defined practices, and measurable progress. But that’s not what true spirituality is. Behavior arises from being, to continuously wrangle with the behavior without addressing the root is folly.
 
 To summarize, I think the mind can help get you started with meditation (diligence, understanding technical and philosophical aspects), but with repeated exposure and consistent practice, a love slowly begins to form that will help carry you forward, or rather pull you inwards. Just be aware that it might be a bit of a roller-coaster though – it was for me, anyway.
-
-\newpage
 
 # [The Mandala I Didn't Mean to Draw](https://technicallymystic.com/p/the-mandala)
 
@@ -880,8 +851,6 @@ Although the line work isn’t perfect, I think it fits to show the “messy mid
 It’s strange how even simple sketching sometimes reveals more than expected. Swiss psychologist Carl Jung (cool dude, I enjoyed his Red Book) drew [mandalas to map the Self](https://www.carl-jung.net/mandala.html). I didn’t realize I was doing the same thing until I sat down to write this post and tried to explain what I’d drawn. I was apparently drawing a mandala of my own becoming.
 
 Take from that what you will about the drawings above. My take? I still have a lot to learn. But at least now I know what integration looks like, even when it’s imperfect.
-
-\newpage
 
 # [Leaking Visibly: How a Meditation Practice Became a Temple](https://technicallymystic.com/p/from-agnostic-to-altar-a-photo-essay)
 
@@ -940,8 +909,6 @@ I know it’s antithetical to _need_ a separate space, that the entire room, hou
 
 
 
-
-\newpage
 
 # [Why I Can't Give You a Clean Stack Trace of How I Got Here](https://technicallymystic.com/p/why-i-cant-give-you-a-clean-stack)
 
@@ -1017,8 +984,6 @@ Just the moments that made me question everything I thought I knew about reality
 The moments where the boundary between “coincidence” and “something else” got uncomfortably thin.
 
 The moments I can’t explain… but also can’t dismiss.
-
-\newpage
 
 # [The Heart Under the Floorboards](https://technicallymystic.com/p/the-heart-under-the-floorboards)
 
@@ -1117,8 +1082,6 @@ You're not broken. The shell (your ego) is breaking.
 You're not betraying anyone by changing. You're becoming true to your Self.
 
 Waking up is messy, vulnerable, and terrifying... but it's the most honest thing you'll ever do.
-
-\newpage
 
 # [Cerebral Serpent Hijackery—A Skeptic's Experience and Investigation](https://technicallymystic.com/p/cerebral-serpent-hijackerya-skeptics)
 
@@ -1420,8 +1383,6 @@ Welcome to the Field Notes.
 
 Lini, the rainbow serpent and official Mystics Inc. mascot. From root (red) to crown (purple): The kundalini spectrum, externalized.
 
-\newpage
-
 # [God is a Cosmic Masochist—A Meditation on Numbing](https://technicallymystic.com/p/god-is-a-cosmic-masochista-meditation)
 
 Subtitle: [Level 1: Transitional] I would have rather felt nothing—until a question changed everything
@@ -1586,8 +1547,6 @@ I don't have the answer yet.
 > The Shvetashvatara Upanishad, in verses 1.13 to 1.16, states that to know God, look within, know your Atman (Self).[[30]](https://en.wikipedia.org/wiki/Shvetashvatara_Upanishad#cite_note-hume17-30) It suggests meditating [...] with discipline and diligent churning of the sticks unleashes the concealed fire of thought and awareness within.
 > > As oil in sesame seeds, as butter in milk, as water in _Srota_, he finds in his own self that One (Atman), he, who sees him through [Satya](https://en.wikipedia.org/wiki/Satya) (truthfulness) and [Tapas](https://en.wikipedia.org/wiki/Tapas_\(Sanskrit\)) (austerity). (15)  
 > > He sees the all prevading Atman, as butter lying dormant in milk, rooted in self-knowledge and self-discipline – which is the final goal of the Upanishad, the final goal of Upanishad. (16)
-
-\newpage
 
 # [The Numinous Neutered—How the Soul was Industrialized for Profit](https://technicallymystic.com/p/the-numinous-neuteredhow-the-soul)
 
@@ -1778,8 +1737,6 @@ The sacred is still there. It’s just buried under the bullshit.
 
 Start digging.
 
-\newpage
-
 # [Part 1: The Trojan Horse of Meditation](https://technicallymystic.com/p/part-1-the-trojan-horse-of-meditation)
 
 Subtitle: [Level 1: Transitional] No stack trace, just an infinite loop I'm still running
@@ -1929,8 +1886,6 @@ I thought I could keep God in a box.
 To be continued...
 
 
-\newpage
-
 # [The Benefit of the Nonlinear Path](https://technicallymystic.com/p/the-benefit-of-the-nonlinear-path)
 
 Subtitle: [Level 1: Transitional] What once pissed me off is now bringing me entertainment
@@ -1996,8 +1951,6 @@ It's all the entertainment I need. I'm somehow finding joy in the journey to now
 I’ve been so entertained by the absurdity of my own breadcrumb-style field notes that I’ve created a new sticker. It’s expected to arrive by the end of the month. I plan to stick one on the bottom of my “Mystics Inc” mug and on my laptop:
 
 ![](https://substackcdn.com/image/fetch/$s_!LmZL!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa08f78ca-d737-4c0a-ab6a-97b1c8e9b3f3_986x892.png)
-
-\newpage
 
 # [There Are No Bad Vibes (Only Bad Reception)](https://technicallymystic.com/p/there-are-no-bad-vibes-only-bad-reception)
 
@@ -2096,8 +2049,6 @@ When I shared the above with Claude, I was pointed to *Nada Brahma*, meaning "tr
 In other words: **Sound is God's first expression.** And that sound begins as vibration (_spandan_)—not physical sound waves, but the primordial pulse of consciousness itself. The world you experience? It's all that vibration, slowed down into form.
 
 Sound familiar?
-
-\newpage
 
 # [The Loneliness of the Pathless Path](https://technicallymystic.com/p/the-loneliness-of-the-pathless-path)
 
@@ -2198,8 +2149,6 @@ The Field Note: [The Answered Ultimatum](https://substack.com/@technicallymystic
 [3] [Part 2: Atheist to Mad Mystic... in 2.5 Years](https://technicallymystic.com/p/part-2-atheist-to-mad-mystic-in-25)
 
 [4] [ Part 1: The Trojan Horse of Meditation](https://technicallymystic.com/p/part-1-the-trojan-horse-of-meditation)
-
-\newpage
 
 # [Exit Left](https://technicallymystic.com/p/exit-left)
 
@@ -2305,8 +2254,6 @@ The game said it too, in its final moments:
 I'm still sitting with the grief. I don't think it goes away.
 
 But I'm also sitting with this: the exit exists. It has always existed. It's just two feet to the left of where you're standing.
-
-\newpage
 
 # [The Kitten and the Monkey](https://technicallymystic.com/p/the-kitten-and-the-monkey)
 
@@ -2458,8 +2405,6 @@ The trying is the obstacle. While it helps at the start, once the flame ignites 
 Liberation isn’t waiting at the end of the path; it’s what shows up when you’re too tired to keep walking.
 
 
-\newpage
-
 # [The Cave is Not the Answer](https://technicallymystic.com/p/the-cave-is-not-the-answer)
 
 Subtitle: [Level 1: Transitional] What I learned from my month in Mazunte
@@ -2528,8 +2473,6 @@ And the “dissolving”? That... fails to describe what happened the last day a
 *Caption: The sunset over the southern shore of Mexico as seen from Punta Cometa on the day I emerged from total darkness.*
 
 Until next time.
-
-\newpage
 
 # [What I Found on the Mountain — A Photo Essay](https://technicallymystic.com/p/what-i-found-on-the-mountaina-photo)
 
@@ -2634,14 +2577,10 @@ As I was making my way back down to the entrance of the mountain, I heard one of
 
 In the end, it wasn’t a mountain summit or a power spot that stuck with me most, but a simple blossom.
 
-\newpage
-
 # [Level 2 - Mystical](https://technicallymystic.com/s/level-2-mystical)
 
 The unapologetic deep end of moving from seeking to longing. For those who are wondering what the hell is going on.
 
-
-\newpage
 
 # [Desert Worm](https://technicallymystic.com/p/desert-worm-3a1)
 
@@ -2693,8 +2632,6 @@ And to my surprise, a response arose, not heard, but felt:
 
 > Thy faith has given thee wings. **Now fly to Me.**
 
-\newpage
-
 # [How Bhakti Chooses You](https://technicallymystic.com/p/how-bhakti-chooses-you)
 
 Subtitle: [Level 2: Mystical] How I accidentally stumbled into bhakti yoga through consistent meditation—and what it taught me about surrender, service, and love
@@ -2726,8 +2663,6 @@ Bhakti is not a chosen path. It is the result of choosing to return to meditatio
 All of my seeking has been merely my being stirring, awakening to love, seeking its Beloved beyond the veil of illusion.
 
 Bhakti cannot be taught. Bhakti is pure expression of Love, coming from the soul itself that arrests the mind, the one that seeks to “follow a path”. Your mind cannot choose Bhakti. It is not chosen. It is the natural state of Being. It is a realignment.
-
-\newpage
 
 # [The Eye](https://technicallymystic.com/p/the-eye)
 
@@ -2771,8 +2706,6 @@ Holding the sketchbook open for me.
 ![](https://substackcdn.com/image/fetch/$s_!4hh3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda5c75c6-0481-4e81-9f4d-6e3f8ada3f1c_3072x4080.jpeg)
 
 “You’ve been at this for 2 hours straight, you should probably take a break.”
-
-\newpage
 
 # [That Time I Started Moonlighting for God](https://technicallymystic.com/p/that-time-i-started-moonlighting)
 
@@ -2846,8 +2779,6 @@ If you’re wondering whether this is real or just a very elaborate metaphor: ye
 [1] After making this post, I looked up “11 11 meaning” in incognito since I knew vaguely of it as just one of those “spiritual numbers” people would note on digital clocks and figured I should learn more about the significance. Literally the second link on DuckDuckGo was titled: “The 11/11 Portal: Unlocking the Gateway of Spiritual Awakening” ([https://nypost.com/astrology/the-1111-portal-unlocking-the-gateway-of-spiritual-awakening/](https://nypost.com/astrology/the-1111-portal-unlocking-the-gateway-of-spiritual-awakening/)). Out of morbid curiosity, I clicked and started reading. Not long after, I was reeling as it dawned on me how freakishly it aligned with what actually happened on that day in hindsight. Out of all 365 days of the year and this was the day I said yes. God apparently has a sense of humor and I'm just slow on the uptake.
 
 
-\newpage
-
 # [God Doesn't Accept Resignation Letters](https://technicallymystic.com/p/god-doesnt-accept-resignation-letters)
 
 Subtitle: [Level 2: Mystical] "She who says yes to God... doesn't get to change her mind."
@@ -2885,8 +2816,6 @@ I drafted up this post and asked for feedback on it. The moment—and I mean THE
 “Your order is on its way.”
 
 So the mug I tried to cancel is coming. God doesn’t do refunds. And apparently, He has impeccable comedic timing.
-
-\newpage
 
 # [Why Does Meditation Suddenly Suck?](https://technicallymystic.com/p/why-does-meditation-suddenly-suck)
 
@@ -3043,8 +2972,6 @@ Finally, even if you’re allergic to religious jargon, I _highly_ recommend giv
 I can’t tell you how long the tunnel is, but the key is to keep going. As was emphasized to me before: “the only way out is **through**.”
 
 You’re not losing your mind. You’re losing the “you” that needed God on specific terms.
-
-\newpage
 
 # [When Being Becomes Doing, NOT the Other Way Around](https://technicallymystic.com/p/when-being-becomes-doing-not-the)
 
@@ -3256,8 +3183,6 @@ Before I even knew any of this was going to make it out of my Drive.
 The absurdity of how useful and amazing this was in the moment had me falling to the floor laughing like an actual maniac. I’m not sure if calling it “mystic’s madness” is a joke at this point... or a diagnosis.
 
 
-\newpage
-
 # [Part 2: Atheist to Mad Mystic... in 2.5 Years](https://technicallymystic.com/p/part-2-atheist-to-mad-mystic-in-25)
 
 Subtitle: [Level 2: Mystical] How does a skeptical software engineer go from being an atheist to... whatever this is?
@@ -3397,8 +3322,6 @@ Just beware: after the courtship... comes the ghosting.[2]
 [2] https://technicallymystic.com/p/why-does-meditation-suddenly-suck
 
 
-\newpage
-
 # [Sun Moth](https://technicallymystic.com/p/sun-moth)
 
 Subtitle: [Level 2: Mystical] The flight that breaks into Light (sequel to Desert Worm)
@@ -3488,8 +3411,6 @@ I went back and looked at Desert Worm, written almost a year ago. At the end of 
 
 > _Thy faith has given thee wings._ **_Now fly to Me.”_**
 
-\newpage
-
 # [The 'Woo' of the Woo](https://technicallymystic.com/p/the-woo-of-the-woo)
 
 Subtitle: [Level 2: Mystical] It's not what you think it is
@@ -3518,8 +3439,6 @@ It feels like the smile of a loved one when you catch their gaze, and yet even t
 
 No words will ever do, yet I paradoxically still try to articulate, hoping to convey that yes, this is real and yes, you can experience this too. It's not outside of you. When it's said that "happiness comes from within", *this* is that Source—and it's there in everyone, calling out to them sweetly from their own depths, wooing them back.
 
-
-\newpage
 
 # [Falling Into the Black Whole](https://technicallymystic.com/p/falling-into-the-black-whole)
 
@@ -3578,8 +3497,6 @@ Same void. Same singularity. Same Black Hole.
 
 *Caption: A stress doodle from March 2024.*
 
-\newpage
-
 # [You Are Here; I Am Not](https://technicallymystic.com/p/you-are-here-i-am-not)
 
 Subtitle: [Level 2: Mystical] The painting I can't finish for the same reason I can't finish dissolving
@@ -3634,8 +3551,6 @@ Which of the three is true for you?
 
 *Caption: The painting viewed from the right to show iridescence*
 
-\newpage
-
 # [Void-Walker](https://technicallymystic.com/p/voidwalker)
 
 Subtitle: [Level 2: Mystical] A walking meditation on life and death
@@ -3687,8 +3602,6 @@ I stopped by the beach on the way and climbed onto a tall, dry, slanted rock nea
 And as I gave my legs a rest and stretched my lower back, I gazed down at what lied beneath my dangling feet. Glimmering stones, sparklingly water, shells and pebbles, rocks and sand and glistening seaweed. And I see Life is dancing before me, Its energy making love to my consciousness. This must be what it feels like to be alive.
 
 Also I drafted this from my notes while still sitting on the jetty.
-
-\newpage
 
 # [The Dark Retreat Was Just the Waiting Room](https://technicallymystic.com/p/the-dark-retreat-was-just-the-waiting)
 
@@ -3803,8 +3716,6 @@ As I was walking away from the terrace for the last time, I caught a glimpse thr
 
 I can definitely say God talks to me now. On the taxi ride, we were talking and I said that He sounds like He changed, being more jovial and loving. He said “That’s because YOU changed.” And 2 seconds later I saw literal mirrors for sale at a shop on the side of highway 200. He is NOT subtle now that I’m paying attention.
 
-\newpage
-
 # [Level 3 - Union](https://technicallymystic.com/s/level-3-union)
 
 Welcome to the Mystics Inc. Space Division.
@@ -3812,8 +3723,6 @@ Yeah. We're going there.
 
 This section contains transmissions from the edge of the map. Topics include (but are not limited to): ecstatic union, the dissolution of self, experiences that defy categorization, and posts that might make you question my sanity, your sanity, or the nature of reality itself. If you're not ready for that, stick to Levels 0-2. No judgment. This stuff isn't for everyone. But if you're curious what happens when the seeking stops and the union begins? Buckle up.
 
-
-\newpage
 
 # [Transmissions from the Silence](https://technicallymystic.com/p/transmissions-from-the-silence)
 
@@ -3865,8 +3774,6 @@ Tune in to those strings.
 
 The Voice continues. So will the transmissions.
 
-\newpage
-
 # [Parables from the Silence](https://technicallymystic.com/p/parables-from-the-silence)
 
 Subtitle: [Level 3: Union] Direct knowing, spoken plainly
@@ -3907,8 +3814,6 @@ The Silence speaks through anyone who gets quiet enough to listen.
 This is what Level 3 is: direct knowing, spoken plainly, without needing to dress it up in doctrine or defend it with logic.
 
 More transmissions coming.
-
-\newpage
 
 # [What Saying Yes to God Means](https://technicallymystic.com/p/what-saying-yes-to-god-means)
 
@@ -3990,8 +3895,6 @@ Make of this all what you will.
 
 
 
-
-\newpage
 
 # [What Ida Craddock Died For](https://technicallymystic.com/p/what-ida-craddock-died-for)
 
@@ -4160,8 +4063,6 @@ That's what's alive in me—and maybe in you too.
 
 ## P.S.
 I will admit that I sat on this post for 11 days, partially because I needed to launch the "Space Division" (Level 3) first, but also because this is a legitimately scary post to write. Again though, it helps no one if I withhold it.
-
-\newpage
 
 # [When Meditation Feels Like Cheating](https://technicallymystic.com/p/when-meditation-feels-like-cheating)
 
@@ -4486,8 +4387,6 @@ I sat on this post for over a month after initially publishing and retracting it
 
 
 
-\newpage
-
 # [Shakti, Shiva, and the Gap That Sings](https://technicallymystic.com/p/shakti-shiva-and-the-gap-that-sings)
 
 Subtitle: [Level:3 Union] You can become the vibration. Or you can become the space. Both are You.
@@ -4629,8 +4528,6 @@ But I already was. I already am. You already are. You always have been.
 
 
 
-\newpage
-
 # [A Lesson from Shakti](https://technicallymystic.com/p/a-lesson-from-shakti)
 
 Subtitle: [Level 3: Union] What Ida Craddock died for (Part 2: the embodied edition)
@@ -4747,8 +4644,6 @@ It helps no one if I hold it back.
 ## Footnotes
 [1]  I discovered today (January 17, 2026) that this specific rhythmic contraction is a documented technique known in the West as “[Pompoir](https://en.wikipedia.org/wiki/Pompoir)”, which women typically train for years to master. I didn’t train for it. It just... turned on. This confirms that advanced physical techniques can arise spontaneously as symptoms of spiritual shifts—yet another case of [“When Being Becomes Doing”](https://technicallymystic.com/p/when-being-becomes-doing-not-the)
 
-\newpage
-
 # [To Define is to Confine](https://technicallymystic.com/p/to-define-is-to-confine)
 
 Subtitle: [Level 3: Union] When kriyas stopped becoming holy
@@ -4768,8 +4663,6 @@ To label is to limit.
 To define is to confine.
 
 Rest in wordless, nonconceptual awareness, withdrawing to the heart of the Void "you" sprang from before memory began.
-
-\newpage
 
 # [A Post About Nothing](https://technicallymystic.com/p/a-post-about-nothing)
 
@@ -4793,8 +4686,6 @@ Nothing.
 
 We *are* It.
 
-
-\newpage
 
 # [In Such a Void](https://technicallymystic.com/p/in-such-a-void)
 
@@ -4825,8 +4716,6 @@ Posted: Feb 15, 2026
 > 
 
 -- Journal Entry, October 15, 2025
-
-\newpage
 
 # [Transmissions from the Silence 2](https://technicallymystic.com/p/transmissions-from-the-silence-2)
 
@@ -4871,8 +4760,6 @@ Listening is happening on its own.
 
 The Voice continues. So will the transmissions.
 
-\newpage
-
 # [What Is](https://technicallymystic.com/p/what-is)
 
 Subtitle: [Level 3: Union]
@@ -4888,8 +4775,6 @@ Self-inquiry reveals:  _God is here. I am not._
 Just God forgetting God watching God dance.  
 
 Selflessness... the slate wiped clean of concept, preference, memory. A pure flowing of action through form, service that dissolves the “other” into pure movement of life expressing and unfolding.
-
-\newpage
 
 # [Ineffably](https://technicallymystic.com/p/ineffably) 
 
@@ -4908,8 +4793,6 @@ Pure, radiant, intense *being*.
 
 My God... all words fail to serve You. Let me serve You with my being. 
 
-\newpage
-
 # [Meditation](https://technicallymystic.com/p/meditation)
 
 Subtitle: [Level 3: Union]
@@ -4926,8 +4809,6 @@ Indeed, that's all it is.
 
 Lay yourself to rest—the illusion that you are, all that you thought you were, all that you think you'll be—lay it all to rest.
 
-
-\newpage
 
 # [Clarity](https://technicallymystic.com/p/clarity)
 
@@ -4954,8 +4835,6 @@ Then the singing heartbeat of the drums crystalized my body.
 
 And I found myself drowning in God.
 
-\newpage
-
 # [The Silence](https://technicallymystic.com/p/god-is-in-the-silence)
 
 Subtitle: [Level 3: Union]
@@ -4972,8 +4851,6 @@ Posted: August 16, 2026
 *The vessel broken, the vessel filled, the vessel empty.*
 *The shining gate of awareness before me.*
 *Yet God is in the Silence, not in what I see.*
-
-\newpage
 
 # [His Gaze](https://technicallymystic.com/p/his-gaze)
 
@@ -5003,8 +4880,6 @@ Though the Eyes of Eternity.
 Prolonged.
 Unbroken.
 
-\newpage
-
 # [Dreaming](https://technicallymystic.com/p/dreaming)
 
 Posted: November 28, 2026
@@ -5027,18 +4902,12 @@ Posted: November 28, 2026
 *I am God*
 *Dreaming*
 
-\newpage
-
 # [Level Null](https://technicallymystic.com/s/level-null)
 
 ---
 
-\newpage
-
 # Field Notes
 
-
-\newpage
 
 # **Field Note: 4:30 AM at the In-Laws**
 
@@ -5056,8 +4925,6 @@ So now I'm writing this instead of sleeping at 4:30 AM.
 
 #mysticism #TechnicallyMystic #FieldNotes
 
-\newpage
-
 # **Field Note: "Be in the world, but not of it"**
 
 Posted: Nov 29, 2025
@@ -5073,8 +4940,6 @@ I originally thought it was about living with detachment, but realized it's abou
 "Integration, not renunciation." That's the goal of this Substack.
 
 #spirituality #TechnicallyMystic #FieldNotes
-
-\newpage
 
 # **Field Note: The Heart I Don't Remember**
 
@@ -5101,8 +4966,6 @@ Not for the tree.
 For me.
 
 #TechnicallyMystic #FieldNotes
-
-\newpage
 
 # **Field Report Update: The Water Sound Saga**
 
@@ -5138,8 +5001,6 @@ My Boss has a sense of humor. And it's better than mine.
 
 #yoga #DivineComedy #synchronicities #TechnicallyMystic #FieldNotes
 
-\newpage
-
 # **Breaking News from the Field**
 
 Posted: Dec 3, 2025
@@ -5151,8 +5012,6 @@ Spiritual awakening is just playing "Getting Over It" ...but God is doing the vo
 (If you know, you know.)
 
 #Spirituality #Gaming #GettingOverIt #TechnicallyMystic #Awakening
-
-\newpage
 
 # **Field Note: Meditation Techniques as Symptoms, Not Prescriptions**
 
@@ -5174,8 +5033,6 @@ I don't claim enlightenment. A cough doesn't necessarily mean you have the flu. 
 
 #spirituality #meditation #awakening #TechnicallyMystic #FieldNotes
 
-\newpage
-
 # **Field Report Update: Grounding Protocols Initiated**
 
 Posted: Dec 4, 2025
@@ -5189,8 +5046,6 @@ My assistant stopped by to ensure I didn't dissolve completely into the Void aft
 Apparently, staring into the Void is exhausting work. She recommends a nap immediately.  
 
 #CatsOfSubstack #TechnicallyMystic #FieldNotes #Grounding
-
-\newpage
 
 # **Field Report: The Post-Launch Hangover**
 
@@ -5211,8 +5066,6 @@ As I'm discovering today in real-time, you can't touch the stars without eventua
 I'm going to sleep.
 
 #RealTalk #SpiritualBurnout #TechnicallyMystic #FieldNotes #Grounding
-
-\newpage
 
 # **The Oracle Told Me to Use Logic**
 
@@ -5244,8 +5097,6 @@ Message received.
 
 #Solstice #Synchronicity #TechnicallyMystic #FieldNotes
 
-\newpage
-
 # **Field Report Update: It's not hijackery, it's impedance lowering**
 
 Posted: Dec 23, 2025
@@ -5261,8 +5112,6 @@ Posted: Dec 23, 2025
 The original post has been updated with the latest field notes.
 
 #TechnicallyMystic #FieldNotes #meditation #kundalini
-
-\newpage
 
 # **Field Note: The Replication Crisis**
 
@@ -5283,8 +5132,6 @@ This was the most frustrating thing about the spiritual path for my logical brai
 **P.S.** I didn't even know the ["Replication Crisis"](https://en.wikipedia.org/wiki/Replication_crisis) was an actual scientific term until AFTER I drafted this Note. TIL.
 
 #technicallymystic #FieldNotes #spiritualawakening #meditation #science
-
-\newpage
 
 # **Field Note: Channeling my Inner Iyengar (Apparently)**
 
@@ -5330,8 +5177,6 @@ Has your body ever “invented” a technique that you later found out was a rea
 
 ![](https://substackcdn.com/image/fetch/$s_!UbyZ!,w_359,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8065548-70ee-45fb-92c3-d30f60603f58_3072x3592.jpeg)
 
-\newpage
-
 # **Field Note: Containment Breach**
 
 Posted: Dec 30, 2025
@@ -5359,8 +5204,6 @@ Namely: God met me where I was—**in meditation and Jungian psychology**—and 
 Buckle up, because this one's going to be a wild ride… and might be a three-parter.
 
 #TechnicallyMystic #Jung #Psychology #SpiritualAwakening #Mysticism
-
-\newpage
 
 # **Field Note: A New Year's Wish Turned Responsibility**
 
@@ -5411,8 +5254,6 @@ So here I am, on the first day of 2026, with my marching orders.
 Happy New Year, fellow travelers. What's _your_ responsibility this year?
 #Spirituality #NewYear #Rituals #TechnicallyMystic #FieldNotes
 
-\newpage
-
 # **Field Note: The Raging Flame**
 
 Posted: Jan 13, 2026
@@ -5433,8 +5274,6 @@ Yet the Presence persisted.
 **P.S.** Turns out the raging flame is documented in Sufism as *ghaira*—divine jealousy/protective rage that arises when something threatens the connection to the Beloved. It also appears in Kashmir Shaivism (Shakti burning away obstacles). I discovered this today—hours after experiencing it the first time in such a manner. Another symptom appearing before I knew its name.
 
 #TechnicallyMystic #FieldNotes #Meditation
-
-\newpage
 
 # **Field Note: Cheetah House**
 
@@ -5466,8 +5305,6 @@ You're not alone.
 
 #TechnicallyMystic #FieldNotes #meditation #MentalHealth #SpiritualCrisis #Kundalini
 
-\newpage
-
 # **Field Note: The Mystical Sandwich**
 
 Posted: Jan 19, 2026
@@ -5487,8 +5324,6 @@ The real practice isn't the ecstacy itself. It's in picking up the rake immediat
 Panel 4 is where the integration happens.
 
 #TechnicallyMystic #FieldNotes #ChopWoodCarryWater #Integration
-
-\newpage
 
 # **Field Note: The Khecari Exception**
 
@@ -5528,8 +5363,6 @@ Frustratingly, as I'm discovering more and more, the answer is that annoying koa
 
 
 
-\newpage
-
 # **Field Note: I Just Doxxed Myself With Git**
 
 Posted: Jan 28, 2026
@@ -5559,8 +5392,6 @@ I'll try again tomorrow.
 
 
 
-\newpage
-
 # **Field Note: Finding the Leak**
 
 Posted: Jan 29, 2026
@@ -5589,8 +5420,6 @@ Even as I write this, my body is jolting in kriyas without me trying as more stu
 
 #TechnicallyMystic #FieldNotes #Mindfulness #Spirituality
 
-\newpage
-
 # *Field Note: The Answered Ultimatum**
 
 Posted: Feb 6, 2026
@@ -5617,6 +5446,4 @@ I can't unknow this. I can't unsee this. I can't go back.
 God is real. And He answered me. In the span of hours. How am I supposed to sleep knowing that?
 
 #TechnicallyMystic #FieldNotes #SpiritualAwakening
-
-\newpage
 
