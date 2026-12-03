@@ -104,7 +104,7 @@ The backdrop of everything.
 
 # [Level 0 - Technical](https://technicallymystic.com/s/level-0-technical)
 
-Burnout, skepticism, and the rational analysis of spiritual phenomena. This is where I try to make sense of the “woo” without losing my grounding.
+Burnout, skepticism, and the rational analysis of spiritual phenomena. This is where I made sense of the woo without losing my grounding.
 
 
 # [The Engine(er) Is Smoking: A Survival Guide for Tech Burnout](https://technicallymystic.com/p/the-engineer-is-smoking-a-survival)
@@ -3718,10 +3718,7 @@ I can definitely say God talks to me now. On the taxi ride, we were talking and 
 
 # [Level 3 - Union](https://technicallymystic.com/s/level-3-union)
 
-Welcome to the Mystics Inc. Space Division.
-Yeah. We're going there.
-
-This section contains transmissions from the edge of the map. Topics include (but are not limited to): ecstatic union, the dissolution of self, experiences that defy categorization, and posts that might make you question my sanity, your sanity, or the nature of reality itself. If you're not ready for that, stick to Levels 0-2. No judgment. This stuff isn't for everyone. But if you're curious what happens when the seeking stops and the union begins? Buckle up.
+Welcome to the Mystics Inc. Space Division. Transmissions from the edge of the map: ecstatic union, the dissolution of self, experiences that defy categorization. The seeking stops here. The union begins.
 
 
 # [Transmissions from the Silence](https://technicallymystic.com/p/transmissions-from-the-silence)
