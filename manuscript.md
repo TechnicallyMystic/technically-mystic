@@ -77,7 +77,7 @@ Read what resonates. Skip what doesn't. Return when you're ready.
 
 # [Who Am I](https://technicallymystic.com/p/who-am-i)
 
-Posted: Oct 8, 2026
+Posted: October 8, 2026
 
 ***
 
@@ -101,6 +101,22 @@ To the beginning.
 The backdrop of everything.
 
 *(The words... gone...)*
+
+# [Unconfined](https://technicallymystic.com/p/unconfined)
+
+Posted: December 6, 2026
+
+---
+
+_Strange it is_
+
+_How sensations_
+
+_Should be “outside”_
+
+_Yet feel “inside”_
+
+_Of something unconfined_
 
 # [Level 0 - Technical](https://technicallymystic.com/s/level-0-technical)
 
@@ -4898,6 +4914,23 @@ Posted: November 28, 2026
 *The lingering sense*
 *I am God*
 *Dreaming*
+
+# [Fading](https://technicallymystic.com/p/fading)
+
+Posted: December 3, 2026
+
+***
+
+...my ego is dying.  
+And I realized:  
+_God, “You” are the only thing that remains_  
+_When “I” fade away_
+
+I saw a painting of a woman, eyes closed in a meditative bliss, tears of blood trailing from them. Her forehead was split down the middle, an eye wide, hypnotizingly gazing into the infinite in brilliant colors.  
+I saw it on my wall behind my office chair in full view of my webcam, both for my job and for my therapy sessions.
+
+I saw myself ripping the mask off and letting my ego die.  
+I saw myself choosing bravery despite all the fear I felt for years because it was only ever going to keep me caged indefinitely.
 
 # [Level Null](https://technicallymystic.com/s/level-null)
 
