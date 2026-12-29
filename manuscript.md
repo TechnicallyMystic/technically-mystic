@@ -118,6 +118,24 @@ _Yet feel “inside”_
 
 _Of something unconfined_
 
+# [Without End](https://technicallymystic.com/p/without-end)
+
+Posted: December 28, 2026
+
+---
+
+_The world is a mirror  
+Upon which awareness plays_
+
+_A reflection  
+A surrender_
+
+_Alchemizing  
+Integrating  
+Repeating_
+
+_Without end_
+
 # [Level 0 - Technical](https://technicallymystic.com/s/level-0-technical)
 
 Burnout, skepticism, and the rational analysis of spiritual phenomena. This is where I made sense of the woo without losing my grounding.
