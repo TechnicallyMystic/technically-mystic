@@ -1,10 +1,8 @@
-\frontmatter
 
 > "To the superficial observer, it will appear like madness"
 
 -- C.G. Jung, The Red Book
 
-\newpage
 
 # Dedication
 
@@ -36,7 +34,6 @@ These are mine.
 
 For whoever comes next.
 
-\newpage
 
 # Disclaimer
 
@@ -49,9 +46,7 @@ please consult a qualified healthcare professional.
 The author is not a licensed therapist, medical doctor, or ordained
 spiritual teacher. This is a field report, not a prescription.
 
-\newpage
 
-\tableofcontents
 
 # How to Read
 
@@ -77,9 +72,7 @@ The notes are grouped by depth:
 
 Read what resonates. Skip what doesn't. Return when you're ready.
 
-\newpage
 
-\mainmatter
 
 
 # [Who Am I](https://technicallymystic.com/p/who-am-i)
